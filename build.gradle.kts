@@ -3,7 +3,7 @@ val tomcatVersion = "11.0.22"
 val tilleggsstønaderLibsVersion = "2026.08.04-15.02.ea2eccef8308"
 val tilleggsstønaderKontrakterVersion = "2026.11.27-14.26.f14b7cbdfd36"
 val familieProsesseringVersion = "2.20261102130905_6ecb98d"
-val tokenSupportVersion = "7.0.1"
+val tokenSupportVersion = "7.1.0"
 val wiremockVersion = "3.0.1"
 val testcontainerVersion = "1.21.4"
 
@@ -14,11 +14,11 @@ plugins {
     application
 
     kotlin("jvm") version "2.4.21"
-    id("com.diffplug.spotless") version "8.11.0"
+    id("com.diffplug.spotless") version "8.12.0"
     id("io.github.ben-manes.versions") version "0.67.0"
     id("se.patrikerdes.use-latest-versions") version "0.2.19"
 
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("plugin.spring") version "2.4.21"
 }
