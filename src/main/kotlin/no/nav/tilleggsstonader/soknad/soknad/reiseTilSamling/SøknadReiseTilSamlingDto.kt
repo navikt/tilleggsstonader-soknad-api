@@ -87,6 +87,7 @@ data class DrosjeInfoDto(
 data class UnntakFraOffentligTransportDto(
     val årsaker: EnumFlereValgFelt<ÅrsakKanIkkeBenytteOffentligTransport>?,
     val leveringOgHentingIBarnehage: LeveringOgHentingIBarnehageDto?,
+    val beskrivelseAvNødvendigUtstyr: VerdiFelt<String>? = null,
 )
 
 data class LeveringOgHentingIBarnehageDto(

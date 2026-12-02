@@ -111,6 +111,7 @@ class ReiseTilSamlingMapper {
                         postnummer = it.postnummer,
                     )
                 },
+            beskrivelseAvNødvendigUtstyr = dto.beskrivelseAvNødvendigUtstyr,
         )
 
     private fun mapOffentligTransport(dto: OffentligTransportInfoDto): OffentligTransportInfo =
