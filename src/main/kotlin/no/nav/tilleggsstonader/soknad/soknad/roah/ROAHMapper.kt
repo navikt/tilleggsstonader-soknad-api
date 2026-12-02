@@ -127,6 +127,7 @@ class ROAHMapper {
     private fun mapUnntakFraOffentligTransport(dto: UnntakFraOffentligTransportDto): UnntakFraOffentligTransport =
         UnntakFraOffentligTransport(
             årsaker = dto.årsaker,
+            beskrivelseAvNødvendigUtstyr = dto.beskrivelseAvNødvendigUtstyr,
             leveringOgHentingIBarnehage =
                 dto.leveringOgHentingIBarnehage?.let {
                     LeveringOgHentingIBarnehage(
