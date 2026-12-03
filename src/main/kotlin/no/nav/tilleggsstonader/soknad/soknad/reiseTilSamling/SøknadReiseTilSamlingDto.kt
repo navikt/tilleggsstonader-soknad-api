@@ -8,10 +8,10 @@ import no.nav.tilleggsstonader.kontrakter.søknad.SelectFelt
 import no.nav.tilleggsstonader.kontrakter.søknad.VerdiFelt
 import no.nav.tilleggsstonader.kontrakter.søknad.felles.AnnenAktivitetType
 import no.nav.tilleggsstonader.kontrakter.søknad.felles.DrivstoffType
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.Transportmiddel
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.ÅrsakKanIkkeBenytteEgenBil
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.ÅrsakKanIkkeBenytteOffentligTransport
 import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.AktivitetTypeUtdanning
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.Transportmiddel
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.ÅrsakKanIkkeBenytteEgenBil
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.ÅrsakKanIkkeBenytteOffentligTransport
 import no.nav.tilleggsstonader.soknad.soknad.HovedytelseDto
 import no.nav.tilleggsstonader.soknad.soknad.SøknadMetadataDto
 
@@ -87,6 +87,7 @@ data class DrosjeInfoDto(
 data class UnntakFraOffentligTransportDto(
     val årsaker: EnumFlereValgFelt<ÅrsakKanIkkeBenytteOffentligTransport>?,
     val leveringOgHentingIBarnehage: LeveringOgHentingIBarnehageDto?,
+    val beskrivelseAvNødvendigUtstyr: VerdiFelt<String>? = null,
 )
 
 data class LeveringOgHentingIBarnehageDto(

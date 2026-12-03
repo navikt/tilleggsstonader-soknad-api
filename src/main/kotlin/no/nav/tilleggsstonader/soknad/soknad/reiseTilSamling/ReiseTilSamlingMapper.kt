@@ -4,19 +4,19 @@ import no.nav.tilleggsstonader.kontrakter.felles.Språkkode
 import no.nav.tilleggsstonader.kontrakter.søknad.DatoFelt
 import no.nav.tilleggsstonader.kontrakter.søknad.InnsendtSkjema
 import no.nav.tilleggsstonader.kontrakter.søknad.SøknadsskjemaReiseTilSamling
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.DrosjeInfo
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.InfoBilKunDelerAvStrekning
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.LeveringOgHentingIBarnehage
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.OffentligTransportInfo
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.PrivatBilInfo
 import no.nav.tilleggsstonader.kontrakter.søknad.felles.ReisemåteAvsnitt
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.UnntakFraOffentligTransport
+import no.nav.tilleggsstonader.kontrakter.søknad.felles.UtgifterPrivatBil
 import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.Adresse
 import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.AvreiseadresseAvsnitt
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.DrosjeInfo
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.InfoBilKunDelerAvStrekning
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.LeveringOgHentingIBarnehage
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.OffentligTransportInfo
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.PrivatBilInfo
 import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.ReiseTilSamlingAktivitetAvsnitt
 import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.Samling
 import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.TilleggsopplysningerAnnenAktivitetAvsnitt
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.UnntakFraOffentligTransport
-import no.nav.tilleggsstonader.kontrakter.søknad.reisetilsamling.UtgifterPrivatBil
 import no.nav.tilleggsstonader.soknad.soknad.SøknadMapper
 import org.springframework.stereotype.Service
 import java.time.LocalDate
@@ -111,6 +111,7 @@ class ReiseTilSamlingMapper {
                         postnummer = it.postnummer,
                     )
                 },
+            beskrivelseAvNødvendigUtstyr = dto.beskrivelseAvNødvendigUtstyr,
         )
 
     private fun mapOffentligTransport(dto: OffentligTransportInfoDto): OffentligTransportInfo =
