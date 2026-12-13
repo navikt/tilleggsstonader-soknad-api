@@ -13,14 +13,14 @@ version = "1.0.0"
 plugins {
     application
 
-    kotlin("jvm") version "2.4.21"
+    kotlin("jvm") version "2.5.0"
     id("com.diffplug.spotless") version "8.12.0"
     id("io.github.ben-manes.versions") version "0.67.0"
     id("se.patrikerdes.use-latest-versions") version "0.2.19"
 
     id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    kotlin("plugin.spring") version "2.4.21"
+    kotlin("plugin.spring") version "2.5.0"
 }
 
 repositories {
@@ -94,7 +94,7 @@ dependencies {
     // Kun for å kunne bruke WebTestClient. Kan fjernes og erstattes av RestTestClient i spring-boot 4
     testImplementation("org.springframework.boot:spring-boot-resttestclient")
     testImplementation("com.github.tomakehurst:wiremock-jre8-standalone:$wiremockVersion")
-    testImplementation("io.mockk:mockk:1.14.12")
+    testImplementation("io.mockk:mockk:1.14.13")
 
     testImplementation("org.testcontainers:postgresql:$testcontainerVersion")
 
