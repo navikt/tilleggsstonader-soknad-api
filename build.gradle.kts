@@ -1,7 +1,7 @@
 val javaVersion = JavaLanguageVersion.of(25)
 val tomcatVersion = "11.0.22"
 val tilleggsstønaderLibsVersion = "2026.08.04-15.02.ea2eccef8308"
-val tilleggsstønaderKontrakterVersion = "2026.12.03-10.39.71fb7d403c00"
+val tilleggsstønaderKontrakterVersion = "2026.12.16-19.23.7c22d8daf3df"
 val familieProsesseringVersion = "2.20261102130905_6ecb98d"
 val tokenSupportVersion = "7.1.0"
 val wiremockVersion = "3.0.1"
@@ -18,7 +18,7 @@ plugins {
     id("io.github.ben-manes.versions") version "0.67.0"
     id("se.patrikerdes.use-latest-versions") version "0.2.19"
 
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     kotlin("plugin.spring") version "2.4.21"
 }
